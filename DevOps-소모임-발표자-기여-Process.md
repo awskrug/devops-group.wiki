@@ -10,7 +10,7 @@ DevOps 는 Culture, Automation, Measurement, Sharing, FileUp/PileUp 등 수 많�
 * 또는 AWS 설계 및 운영에 대한 사례와 노하우 공유 주제를 선택하실 수 있습니다.
 
 ### 발표 방법
-* 짝수월 둘째주 화요일에 공간대여가 가능한 곳 또는 온라인 미팅(https://chime.aws/awskrug-devops-group) 어디서든 진행합니다.
+* ~짝수월 둘째주 화요일에 공간대여가 가능한 곳 또는~ 온라인 미팅(https://chime.aws/awskrug-devops-group) 어디서든 진행합니다.
 * 코로나19로 인하여 온라인 미팅이 우선 고려되어 진행됩니다.
 
 ### 발표 신청/진행 Process
