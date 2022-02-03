@@ -19,7 +19,7 @@ DevOps 는 Culture, Automation, Measurement, Sharing, FileUp/PileUp 등 수 많�
    * 발표 내용이나 진행 내용 등 논의가 필요하신 경우 DevOps 소모임 Slack 채널(https://awskrug.slack.com/archives/C9DDEF7AT) 에서 말씀 부탁 드립니다.
 2. DevOps 소모임 오거나이저가 등록된 내용을 확인 후 Issue 에 업데이트 및 meetup.com 사이트에 일정을 공유합니다.
 3. 발표자료 준비가 완료된 발표자님은 이 repo 를 Fork 하셔서, 발표 자료를 커밋 후, devops-group 리포에 Pull request 를 보내십니다.
-   * 프리젠테이션 자료는 deck 디렉토리 아래에, 코드 등의 다른 자료는 code 디렉토리 아래에 `YYYYMMDD_간단한영문타이틀` 디렉토리 만드셔서 커밋 부탁 드립니다.
+   * 프리젠테이션 자료는 `deck` 디렉토리 아래에, 코드 등의 다른 자료는 `code` 디렉토리 아래에 `YYYYMMDD_간단한영문타이틀` 디렉토리 만드셔서 커밋 부탁 드립니다.
 4. 발표가 완료된 후, 오거나이저가 Pull request 내용을 머지하고 Issue 를 종료합니다.
 
 ## 발표자 특전
