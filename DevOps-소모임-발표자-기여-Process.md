@@ -20,3 +20,7 @@ DevOps 는 Culture, Automation, Measurement, Sharing, FileUp/PileUp 등 수 많�
 3. 발표자료 준비가 완료된 발표자님은 이 repo 를 Fork 하셔서, 발표 자료를 커밋 후, devops-group 리포에 Pull request 를 보내십니다.
    * 프리젠테이션 자료는 deck 디렉토리 아래에, 코드 등의 다른 자료는 code 디렉토리 아래에 `YYYYMMDD_간단한영문타이틀` 디렉토리 만드셔서 커밋 부탁 드립니다.
 4. 발표가 완료된 후, 오거나이저가 Pull request 내용을 머지하고 Issue 를 종료합니다.
+
+### 발표자 특전
+* 발표를 완료하신 분에게는 발표자용 AWS Credit 코드를 전달드립니다. (한 AWS 계정에 한 번만 사용 가능)
+* 특전 제공 내용은 사정에 따라 변경될 수 있습니다.
