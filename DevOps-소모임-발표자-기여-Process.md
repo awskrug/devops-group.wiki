@@ -1,5 +1,6 @@
 ## 인사말
-안녕하세요 AWSKRUG DevOps 모임에 오신 걸 환경합니다. 
+안녕하세요 AWSKRUG DevOps 모임에 오신 걸 환영합니다.
+
 DevOps 는 Culture, Automation, Measurement, Sharing, FileUp/PileUp 등 수 많은 철학, 기술 등 효율적인 서비스 개발 및 운영을 위해 만들어진 사상입니다. 
 본 모임에서는 개인의 S/W철학, 보안, 운영기술 등 DevOps 관련된 모든 사항, AWS를 설계 및 운영에 대한 사례와 노하우를 공유합니다.
 
