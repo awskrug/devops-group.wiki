@@ -13,7 +13,7 @@ DevOps 는 Culture, Automation, Measurement, Sharing, FileUp/PileUp 등 수 많�
 * 짝수월 둘째주 화요일에 공간대여가 가능한 곳 또는 온라인 미팅(https://chime.aws/awskrug-devops-group) 어디서든 진행합니다.
 * 코로나19로 인하여 온라인 미팅이 우선 고려되어 진행됩니다.
 
-### 발표 신청 방법
+### 발표 신청/진행 Process
 1. 발표를 원하시는 분은 현 repo 의 Issues(https://github.com/awskrug/devops-group/issues) 로 발표자의 정보, 발표하실 날짜(조정 가능) 및 발표하실 내용을 등록하십니다.
    * 발표 일정은 발표자료를 준비하시는데 필요한 최소한의 시간 여유를 두고 신청해주세요. (최소 2주 전)
    * 발표 내용이나 진행 내용 등 논의가 필요하신 경우 DevOps 소모임 Slack 채널(https://awskrug.slack.com/archives/C9DDEF7AT) 에서 말씀 부탁 드립니다.
